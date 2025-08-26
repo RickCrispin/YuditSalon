@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins&display=swap');
+/*=================== ALL HEADER ===================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+img {
+    max-width: 100%;  
+}
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.3rem 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 100;
+}
+.header::before { 
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .1);
+    backdrop-filter: blur(40px);
+    z-index: -1;
+}
+.header::after { 
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,.4), transparent);
+    transition: .5s;
+}
+.header:hover::after {
+    left: 100%;
+}
+
+.logo-img {
+    height: 100px;
+    width: 200px;
+}
+
+.navbar a {
+    font-size: 1.15rem;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 2.5rem;
+}
+
+#check {
+    display: none;
+}
+
+.icons {
+    font-size: 2.8rem;
+    right: 5%;
+    color: #fff;
+    cursor: pointer;
+    display: none;
+}
+
+
+@media (max-width: 992px) {
+    .header{
+        padding: 1.3rem 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .icons{
+        display: inline-flex;
+    }
+
+    #check:checked~.icons #menu-icon {
+        display: none;
+    }
+    
+    .icons #close-icon {
+        display: none;
+    }
+
+        #check:checked~.icons #close-icon {
+        display: block;
+        }
+
+    .navbar {
+        position: absolute ;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        height: 0;
+        background: rgba(0, 0, 0, .1);
+        backdrop-filter: blur(40px);
+        box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+        transition: .3s ease;
+        overflow: hidden;
+    }
+    
+    #check:checked~.navbar {
+    height: 17.7rem;
+    }
+
+    .navbar a {
+        display: block;
+        font-size: 1.1rem;
+        margin: 1.5rem 0;
+        text-align: center;
+        transform: translateY(-50px);
+        transition: .3s ease;
+    }
+    
+    #check:checked~.navbar a {
+        transform: translateY(0);
+        opacity: 1;
+        transition-delay: calc(.15s * var(--i));
+        }
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url(/HTML/COSMETOLOGIA/IMAGENES/reservacion.jpg);
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: center; 
+    background-attachment: fixed;
+}
+
+.contenedor_formulario_registro {
+    display: flex;
+    flex-direction: row; 
+    border-radius: 20px;
+    box-shadow: 0 5px 7px rgba(0, 0, 0, 0.1);
+    height: auto; 
+    max-width: 900px;
+    margin: 10px;
+}
+
+.informacion {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-color: #ff6600af;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.info-xd {
+    width: 100%;
+    padding: 0 30px;
+}
+
+.info-xd h2 {
+    font-size: 2.5rem;
+    color: #fff;
+}
+
+.info-xd label i {
+    border-radius: 50%;
+    padding: 15px;
+    margin: 10px 0;
+    border: solid thin #ffffff;
+    color: #000000;
+    background-color: #bde0fe;
+}
+
+.info-xd h3 {
+    color: #d9ed92;
+}
+
+.info-xd p {
+    color: #cce3de;
+}
+
+.formulario_informacion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+    text-align: center;
+    background-color: white;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.formulario_informacion_cuenta {
+    padding: 0 30px;
+}
+
+.formulario_informacion_cuenta h2 {
+    color: #000000;
+    margin-top: 25px;
+    font-size: 2rem;
+}
+
+.formulario_informacion_cuenta p {
+    color: #333;
+}
+
+.iconos {
+    margin: 15px 0;
+}
+
+.form .iconos p {
+    font-size: 12px;
+}
+
+.iconos i {
+    border-radius: 50%;
+    padding: 15px;
+    cursor: pointer;
+    margin: 0 10px;
+    border: solid thin #919191;
+    color: #919191;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.iconos i:hover {
+    background-color: #c7c7f3;
+    color: white;
+}
+
+.form {
+    margin: 30px 0 0 0;
+}
+.form .oculto{
+    background-color: red;
+    display: flex;
+    opacity: 0;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    visibility: hidden;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+}
+.form label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    padding: 0 10px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.form label input {
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    color: #333;
+}
+
+.form label i {
+    color: #a7a7a7;
+}
+
+.form button {
+    background-color: #919191;
+    color: #fff;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.form button:hover {
+    background-color: #333;
+}
+
+/* Media Queries for responsive design */
+@media screen and (max-width: 750px) {
+    html {
+        font-size: 12px;
+    }
+
+    .contenedor_formulario_registro {
+        flex-direction: column; 
+    }
+
+    .informacion, .formulario_informacion {
+        width: 100%;
+        border-radius: 20px; 
+    }
+}
+
+@media screen and (max-width: 580px) {
+    html {
+        font-size: 10px;
+    }
+
+    .informacion {
+        padding: 20px;
+    }
+
+    .formulario_informacion {
+        padding: 20px;
+    }
+
+    .formulario_informacion_cuenta h2 {
+        font-size: 1.5rem; 
+    }
+}
+
+.modal button {
+    background-color: #8cff00;
+    color: #564223;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 0;
+    padding: 10px 15px;
+    margin-top: 10px;
+    box-shadow: 0 2px 5px rgba(216, 54, 54, 0.1);
+}
+
+.modal button:hover {
+    background-color: #eaff00;
+    color: #000305;
+}
+
+.modal-container {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.3);
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    visibility: hidden;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    transition: all .4s;
+}
+
+.modal {
+    background-color: #ffffff;
+    width: 600px;
+    max-width: 100%;
+    padding: 30px 50px;
+    border-radius: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.modal h2 {
+    margin: 0;
+}
+
+.modal p {
+    opacity: 0.7;
+    font-size: 14px;
+}
+

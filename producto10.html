@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <link rel="stylesheet" href="producto10.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<body>
+    <header class="header">
+        <div class="logo-img">
+            <a href="./index.html">
+                <img src="./IMAGENES/logo-negro.webp"></a>
+        </div>
+        <input type="checkbox" id="check">
+
+        <label for="check" class="icons">
+            <i class='bx bx-menu' id="menu-icon"></i>
+
+            <i class='bx bx-x' id="close-icon" ></i>
+        </label>        
+        <nav class="navbar">
+            <a href="#" style="--i:0;">Servicios</a>
+            <a href="./tienda.html" style="--i:1;">Tienda</a>
+            <a href="./reservacion.html" style="--i:2;">Reservar</a>
+            <a href="./ubicanos.html" style="--i:3;">Ubicanos</a>
+            <a href="#" style="--i:4;">Contactanos</a>
+        </nav>
+    </header>
+
+    <div class="container-title">TINTES
+    </div>
+
+    <main>
+        <div class="container img">
+            <img src="./IMAGENES/tintes.jpeg" alt="Imagen-producto"/>
+        </div>
+        <div class="container-info-product">
+            <div class="container-price">
+                <span>S/80.00</span>
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+            <div class="container-add-cart">
+                <button class="cart-button">
+                    <span class="add-to-cart">Add to cart</span>
+                    <span class="added">Added</span>
+                    <i class="fas fa-shopping-cart"></i>
+                    <i class="fas fa-box"></i>
+                </button>
+                <script>
+                    const cartButtons = document.querySelectorAll('.cart-button');
+
+                    cartButtons.forEach(button => {
+	                button.addEventListener('click', cartClick);
+                    });
+
+                    function cartClick() {
+	                let button = this;
+	                button.classList.add('clicked');
+                    }
+                </script>
+            </div>
+            <div class="container-description">
+                <div class="title-description">
+                    <h4>Descripcion</h4>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="text-description">
+                    <p>Transforma tu look y expresa tu personalidad con nuestros tintes de cabello de alta calidad. Ofrecemos una amplia gama de colores vibrantes y duraderos que no solo realzan tu belleza, sino que también cuidan tu cabello. Con fórmulas nutritivas y fáciles de aplicar, cada tinte es una oportunidad para reinventarte y sentirte fabulosa. ¡Atrévete a brillar y a ser tú misma con nuestros tintes!       
+                    </p>
+                </div>
+            </div>    
+            <div class="container-additional-information">
+                <div class="title-additional-information">
+                    <h4>Informacion Adicional</h4>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="text-additional-information">
+                    <p>---------------</p>
+                </div>
+            </div>
+            <div class="container-social">
+                <span>Compartir</span>
+                <div class="container-buttons-social">
+                    <a href="https://mail.google.com/mail/u/1/#sent?compose=DmwnWslvszkVMZpTMfhgRbqRNnfMQmLlTTjNCpcNfCvMKCqCfbdkZHnxvzFHwPjVqrNXgNHhbPhl"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100076449272796"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/yuditsalonhuancayo/"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@yuditsalonhuancayo?_t=8q3mdqwOvSv&_r=1"><i class='bx bxl-tiktok'></i></a>
+                </div>
+            </div>    
+        </div>   
+    </main>
+    <section class="container-related-products">
+        <h2>Productos Relacionados</h2>
+        <div class="card-list-products">
+            <div class="card">
+                <div class="card-img">
+                    <img
+                        src="./IMAGENES/tintes.jpeg"
+                        alt="producto-1"
+                    />
+                </div>
+                <div class="info-card">
+                    <div class="text-product">
+                        <h3>TINTES</h3>
+                        <p class="category">Cambio el color de tu cabello</p>
+                    </div>
+                    <div class="price">S/80.00</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <img
+                        src="./IMAGENES/mechas balayage.jpeg"
+                        alt="producto-2"
+                    />
+                </div>
+                <div class="info-card">
+                    <div class="text-product">
+                        <h3>MECHAS BALAYAGE</h3>
+                        <p class="category">Decolorar el cabello</p>
+                    </div>
+                    <div class="price">
+                        S/240
+                        </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <img
+                        src="./IMAGENES/alisado-japones.jpg"
+                        alt="producto-3"
+                    />
+                </div>
+                <div class="info-card">
+                    <div class="text-product">
+                        <h3>LACEADO JAPONES</h3>
+                        <p class="category">Laceado permanente</p>
+                    </div>
+                    <div class="price">S/180.00</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">
+                    <img
+                        src="./IMAGENES/maquillaje.jpg"
+                    />
+                </div>
+                <div class="info-card">
+                    <div class="text-product">
+                        <h3>PEINADOS Y MAQUILLAJE DE FIESTA</h3>
+                        <p class="category">Peinado según ocasión</p>
+                    </div>
+                    <div class="price">S/120.00</div>
+                </div>
+            </div>
+        </div>
+    </section>    
+        <!--::::Pie de Pagina::::::-->
+        <footer class="pie-pagina">
+            <div class="grupo-1">
+                <div class="box">
+                    <figure>
+                        <a href="./index.html">
+                            <img src="./IMAGENES/logo-blanco.webp" alt="Logo de yudit">
+                        </a>
+                    </figure>
+                </div>
+    
+                <div class="box">
+                    <h2>CONTACTANOS</h2>
+                    <p><b>WHATSAPP:
+                        <br>
+                    </b> 949108461</p>
+                    <p><b>CORREO:</b> yuditsalon.y@gmail.com </p>
+                </div>
+    
+                <div class="ubicacion">
+                    <h2>UBICANOS</h2>
+                    <p>Av. San Carlos N° 1219 - <br>( Esquina con San Antonio ) <br>San Carlos, Huancayo, Peru</p>
+                </div>
+    
+                <div class="box">
+                    <h2>NUESTRAS REDES</h2>
+    
+                    <div class="container">
+                        <a href="https://www.tiktok.com/@yuditsalonhuancayo?_t=8q3mdqwOvSv&_r=1">
+                        <div class="iconst tiktok" >
+                            <i class='bx bxl-tiktok'></i>
+                        </div>
+                        
+                        </a>
+                
+                        <a href="https://www.instagram.com/yuditsalonhuancayo/profilecard/?igsh=Z200eTkwMHJteTNp">
+    
+                        <div class="iconst instagram">
+                            <i class='bx bxl-instagram'></i>
+                        </div>
+                        </a>
+                
+                        <a href="https://www.facebook.com/profile.php?id=100076449272796">
+                        <div class="iconst facebook">
+                            <i class='bx bxl-facebook'></i>
+                        </div>
+                        </a>         
+                    </div>
+                </div class= QUIENES>
+            </div>
+            <div class="grupo-2">
+                <small>&copy; 2024 <b>YUDIT SALON</b> - Todos los Derechos Reservados.</small>
+            </div>
+        </footer>
+        <script src="https://kit.fontawesome.com/e323c1dcce.js" crossorigin="anonymous"></script>
+        <script src="producto10.js"></script>
+</body>
+</html>
